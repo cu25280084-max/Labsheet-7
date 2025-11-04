@@ -1,0 +1,11 @@
+# Q15_replace_word
+old_word = input("Enter the word to replace: ")
+new_word = input("Enter the new word: ")
+file = open("Q1.text", "r")
+text = file.read()
+file.close()
+text = text.replace(old_word, new_word)
+file = open("Q15.text", "w")
+file.write(text)
+file.close()
+print("Word replaced successfully.")
